@@ -1,9 +1,40 @@
 # Installation
 
 ## Phenix
+Please first install PHENIX, see https://www.phenix-online.org/
+ 
+Once you have PHENIX installed, go to the directory where you installed PHENIX.
+
+```
+ source phenix_env.sh
+ phenix.python modules/cctbx_project/libtbx/auto_build/bootstrap.py --builder=qrefine
+ ```
+ Note: adding --nproc=N can speedup the compilation step.
+
+ Note: you may need to use sudo depending on the permissions of your PHENIX installation.
+
+ ###### Using the Git repository of *cctbx*.
+
+To remain up-to-date with the changes in the *cctbx* project that contains many
+of the functions used in Q|R, remove the **cctbx_project** directory in the
+modules directory. The above command will clone it from *GitHub*.
 
 ## qrefine
 
+ Clone the qrefine repo in the modules directory of the Phenix installation.
+```
+  phenix.python -m pip install ase
+  phenix.python -m pip install JPype1
+  phenix.python -m pip install pymongo
+  libtbx.configure qrefine
+```
+
 ## QM engines
+* Terachem
+* Turbomole
+* Gaussian
+* Orca
+* Molpro
 
 ## other engines
+
