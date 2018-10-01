@@ -38,7 +38,6 @@ Java version 8 is known to work with qr.refine's YOINK. It can be downloaded fro
 * Turbomole
 * Gaussian
 * Orca
-* Molpro
 * xTB
 
 ## other engines
