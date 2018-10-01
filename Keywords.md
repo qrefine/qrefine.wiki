@@ -28,9 +28,9 @@ The selection `Auto` referres to pre-defined defaults.
   - `quantum`
     - `engine_name = *mopac ani torchani terachem turbomole pyscf orca gaussian xtb` select program for QM calculations
     - `charge= <int>` global charge (default `None`)
-    - `basis = <str>` (default `Auto`)
-    - `method = <str>` (default `Auto`)
-    - `memory = <str>` (default `None`)
+    - `basis = <str>` basis set for the QM calculation (default `Auto`)
+    - `method = <str>` method for the QM calculation (default `Auto`)
+    - `memory = <str>` memory for the QM program if supported by the interface (default `None`)
     - `nproc = <int>` number of parallel threads for the QM program if supported by the interface (default `None`)
     - `qm_addon = gcp dftd3 gcp-d3` allows additional calcuations of the gCP and/or DFT-D3 corrections using their stand-alone programs
     - `qm_addon_method = <str>` specifies flags for the `qm_addon`. See manual for details.
@@ -40,7 +40,7 @@ The selection `Auto` referres to pre-defined defaults.
   - `dry_run = <bool>` do not perform calculations, only setup steps (default `False`)
   - `sf_algorithm = *direct fft` *ToDo*
   - `refinement_target_name = *ml ls_wunit_k1` *ToDo*
-  - `mode = opt *refine` refinement or geometry optimization
+  - `mode = opt *refine` select refinement or geometry optimization
   - `number_of_macro_cycles = <int> ` *ToDo* (default `1`)
   - `number_of_weight_search_cycles = <int>` *ToDo* (default `50`)
   - `number_of_refine_cycles = <int>` maximum number of refinement cycles (default `5`)
