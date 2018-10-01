@@ -15,5 +15,6 @@ Welcome to the qrefine wiki!
   * [MOPAC](https://github.com/qrefine/qrefine/wiki/QM-interfaces#mopac)
   * [GFN-xTB](https://github.com/qrefine/qrefine/wiki/QM-interfaces#xtb)
   * [ANI](https://github.com/qrefine/qrefine/wiki/QM-interfaces#anitorch-ani)
+* [Examples](https://github.com/qrefine/qrefine/wiki/Examples)
 * [Developers](https://github.com/qrefine/qrefine/wiki/Developers)
 
