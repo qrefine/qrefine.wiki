@@ -29,6 +29,10 @@ modules directory. The above command will clone it from *GitHub*.
   libtbx.configure qrefine
 ```
 
+## install java
+point JAVA_HOME environmental variable to your java installation. 
+Java version 8 is known to work with qr.refine's YOINK. It can be downloaded from here[here](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
 ## QM engines
 * Terachem
 * Turbomole
