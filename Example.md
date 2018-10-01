@@ -1,4 +1,5 @@
 # Example
+*from PDB database to the refined structure*
 
 ## setup
 
