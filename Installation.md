@@ -35,6 +35,7 @@ modules directory. The above command will clone it from *GitHub*.
 * Gaussian
 * Orca
 * Molpro
+* xTB
 
 ## other engines
 *  ANI-1
