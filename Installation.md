@@ -19,10 +19,11 @@ To remain up-to-date with the changes in the *cctbx* project that contains many
 of the functions used in Q|R, remove the **cctbx_project** directory in the
 modules directory. The above command will clone it from *GitHub*.
 
-## qrefine
-
- Clone the qrefine repo in the modules directory of the Phenix installation.
+## manual qrefine installation
+ 
 ```
+  cd $PHENIX
+  git clone https://github.com/qrefine/qrefine.git modules/qrefine
   phenix.python -m pip install ase
   phenix.python -m pip install JPype1
   phenix.python -m pip install pymongo
@@ -32,14 +33,3 @@ modules directory. The above command will clone it from *GitHub*.
 ## install java
 point JAVA_HOME environmental variable to your java installation. 
 Java version 8 is known to work with qr.refine's YOINK. It can be downloaded from here[here](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-
-## QM engines
-* Terachem
-* Turbomole
-* Gaussian
-* Orca
-* xTB
-
-## other engines
-*  ANI-1
-
