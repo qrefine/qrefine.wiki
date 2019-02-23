@@ -4,7 +4,16 @@
 
     mkdir empty_directory
     cd empty_directory
-    qr.test
+    qr.test 
+
+ or for running tests in parallel:
+
+    qr.test --nproc=8
+
+ or for running a single test:
+
+    qr.test --only=14
+
 
 ## command syntax example
 
