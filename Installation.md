@@ -24,15 +24,10 @@ modules directory. The above command will clone it from *GitHub*.
 ```
   cd $PHENIX
   git clone https://github.com/qrefine/qrefine.git modules/qrefine
-  phenix.python -m pip install ase
-  phenix.python -m pip install JPype1
+  phenix.python -m pip install ase==3.17.0
   phenix.python -m pip install pymongo
   libtbx.configure qrefine
 ```
-
-## install java
-point JAVA_HOME environmental variable to your java installation. 
-Java version 8 is known to work with qr.refine's YOINK. It can be downloaded from [here](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
 ## QM Interfaces
 ### QR does not include the QM engines required to run optimization or refinement. You have to install them yourself.
