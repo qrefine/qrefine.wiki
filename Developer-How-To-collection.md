@@ -20,8 +20,11 @@ e.g. `git tag -a v1.3 -m 'helpful message'`
 ### manual install of phenix source version
 - install miniconda (to have the conda binary itself)
 - download and extract phenix where you want
-- enter phenix source directory
-- `ln -s ./modules/cctbx_project/libtbx/auto_build/bootstrap.py .`
-- `python bootstrap.py base --builder=phenix --python=310` 
+- Make a new directory and copy the following files/dirs into the new directory.
+- file: `modules/cctbx_project/libtbx/auto_build/bootstrap.py .`
+- dirs: `rest`, `modules`
+- enter new directory
+- `rm -r modules/boost`
+- `python bootstrap.py base --builder=phenix --python=310`
 - `python bootstrap.py build --builder=phenix --nproc=4` 
 - adjust nproc and python as needed
