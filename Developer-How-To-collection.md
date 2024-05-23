@@ -17,14 +17,14 @@ e.g. `git tag -a v1.3 -m 'helpful message'`
 
 - edit release page with release notes or remove automatic release from github if unwanted
 
-### manual install of phenix source version
+### manual install of phenix source version (select python version)
 - install miniconda (to have the conda binary itself)
 - download and extract phenix where you want
-- Make a new directory and copy the following files/dirs into the new directory.
-- file: `modules/cctbx_project/libtbx/auto_build/bootstrap.py .`
-- dirs: `rest`, `modules`
-- enter new directory
-- `rm -r modules/boost`
+- Make a new directory and copy the following files/dirs into the new directory from the source installer:
+  - file: `modules/cctbx_project/libtbx/auto_build/bootstrap.py`
+  - dirs: `rest`, `modules`
+- enter the new directory
+- `rm -r modules/boost` to use boost from conda
 - `python bootstrap.py base --builder=phenix --python=310`
 - `python bootstrap.py build --builder=phenix --nproc=4` 
-- adjust nproc and python as needed
+- adjust nproc and python version as needed
